@@ -1,0 +1,8 @@
+[24-Jan-2022 10:11:51 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home3/tangentfitness/public_html/demo/register.php on line 2
+[24-Jan-2022 10:14:02 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home3/tangentfitness/public_html/demo/register.php on line 2
+[24-Jan-2022 10:14:02 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home3/tangentfitness/public_html/demo/register.php on line 2
+[24-Jan-2022 10:14:02 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home3/tangentfitness/public_html/demo/register.php on line 2
+[24-Jan-2022 10:14:03 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home3/tangentfitness/public_html/demo/register.php on line 2
+[24-Jan-2022 10:24:50 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home3/tangentfitness/public_html/demo/register.php on line 2
+[24-Jan-2022 10:24:54 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home3/tangentfitness/public_html/demo/register.php on line 2
+[25-Jan-2022 04:51:29 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home3/tangentfitness/public_html/demo/register.php on line 2
